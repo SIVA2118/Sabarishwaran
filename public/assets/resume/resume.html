@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D. Sabarishwaran - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+        }
+
+        .resume-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px;
+            background: #fff;
+        }
+
+        /* Header Section */
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #00ff88;
+            padding-bottom: 20px;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            font-weight: 800;
+            margin-bottom: 5px;
+            letter-spacing: 2px;
+        }
+
+        .header .subtitle {
+            font-size: 0.95em;
+            letter-spacing: 1.5px;
+            margin-bottom: 10px;
+            color: #666;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+
+        .contact-info span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .portfolio-link {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .portfolio-link a {
+            color: #00ff88;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Section Styles */
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 1.4em;
+            font-weight: 700;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #00ff88;
+            color: #000;
+        }
+
+        /* About Section */
+        .about-content {
+            padding: 15px;
+            background: #f9f9f9;
+            border-left: 4px solid #00ff88;
+            line-height: 1.7;
+        }
+
+        /* Education Section */
+        .education-item {
+            margin-bottom: 20px;
+            padding-left: 10px;
+        }
+
+        .education-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+
+        .education-degree {
+            font-weight: 700;
+            font-size: 1.05em;
+        }
+
+        .education-period {
+            font-weight: 600;
+            color: #00ff88;
+        }
+
+        .education-school {
+            font-size: 0.95em;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .education-description {
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        .cgpa {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        /* Experience Section */
+        .experience-item {
+            margin-bottom: 20px;
+            padding-left: 10px;
+        }
+
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+
+        .experience-title {
+            font-weight: 700;
+            font-size: 1.05em;
+        }
+
+        .experience-period {
+            font-weight: 600;
+            color: #00ff88;
+        }
+
+        .experience-company {
+            font-size: 0.95em;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .experience-description {
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        /* Skills Section */
+        .skills-container {
+            padding-left: 10px;
+        }
+
+        .skills-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .skill-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .skill-item::before {
+            content: "•";
+            color: #00ff88;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        .skill-item span {
+            font-size: 0.95em;
+        }
+
+        /* Projects Section */
+        .project-item {
+            margin-bottom: 18px;
+            padding-left: 10px;
+        }
+
+        .project-title {
+            font-weight: 700;
+            font-size: 1.05em;
+            margin-bottom: 5px;
+            color: #000;
+        }
+
+        .project-description {
+            font-size: 0.9em;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background: #fff;
+                margin: 0;
+                padding: 0;
+            }
+
+            .resume-container {
+                max-width: 100%;
+                padding: 20px;
+                margin: 0;
+            }
+
+            .header {
+                page-break-after: avoid;
+            }
+
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .resume-container {
+                padding: 20px;
+            }
+
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .contact-info {
+                gap: 15px;
+            }
+
+            .skills-list {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <!-- Header -->
+        <div class="header">
+            <h1>D. SABARISHWARAN</h1>
+            <div class="subtitle">ELECTRICAL & ELECTRONIC ENGINEER</div>
+            <div class="portfolio-link">
+                PORTFOLIO: <a href="https://sabarishwaran.vercel.app" target="_blank">https://sabarishwaran.vercel.app</a>
+            </div>
+            <div class="contact-info">
+                <span>📱 9944807578</span>
+                <span>📍 Tiruppur, Tamil Nadu</span>
+                <span>📧 d.sabarishwaran@gmail.com</span>
+            </div>
+        </div>
+
+        <!-- About Me Section -->
+        <div class="section">
+            <h2 class="section-title">ABOUT ME</h2>
+            <div class="about-content">
+                Pursuing a career in electrical engineering, a self-motivated individual with the ability to find creative solutions to engineering challenges. Passionate about bridging the gap between hardware and software, creating efficient systems and beautiful digital experiences.
+            </div>
+        </div>
+
+        <!-- Education Section -->
+        <div class="section">
+            <h2 class="section-title">EDUCATION</h2>
+            
+            <div class="education-item">
+                <div class="education-header">
+                    <span class="education-degree">Bachelor of Electrical & Electronics Engineering</span>
+                    <span class="education-period">2022 - 2025</span>
+                </div>
+                <div class="education-school">Erode Sengunthar Engineering College</div>
+                <div class="cgpa">CGPA: 8.2 / 10</div>
+                <div class="education-description">
+                    Discipline is my foundation. Electrical knowledge is my strength. Safety and precision guide my work.
+                </div>
+            </div>
+
+            <div class="education-item">
+                <div class="education-header">
+                    <span class="education-degree">DIPLOMA IN EEE</span>
+                    <span class="education-period">2019 - 2022</span>
+                </div>
+                <div class="education-school">Kongu Vellalar Polytechnic College</div>
+                <div class="cgpa">CGPA: 9.1 / 10</div>
+                <div class="education-description">
+                    Diploma holder in EEE with skills in wiring, circuits, and electrical maintenance.
+                </div>
+            </div>
+        </div>
+
+        <!-- Experience Section -->
+        <div class="section">
+            <h2 class="section-title">EXPERIENCE</h2>
+            
+            <div class="experience-item">
+                <div class="experience-header">
+                    <span class="experience-title">WEB DEVELOPER & ELECTRICAL DESIGNER</span>
+                    <span class="experience-period">2025 - ON GOING</span>
+                </div>
+                <div class="experience-company">VENU SOFTWARES</div>
+                <div class="experience-description">
+                    Working as a Web Developer & Electrical Design Engineer at Venu Softwares. Managing front-end development and electrical system planning.
+                </div>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <span class="experience-title">BLUETOOTH ASSEMBLY & PRODUCTION</span>
+                    <span class="experience-period">10 JUL - 2 SEP 2023</span>
+                </div>
+                <div class="experience-company">VVDN TECHNOLOGY</div>
+                <div class="experience-description">
+                    Internship at an electronics manufacturing company. Gained exposure and improved skill set in the field of Bluetooth assembly and production.
+                </div>
+            </div>
+        </div>
+
+        <!-- Skills Section -->
+        <div class="section">
+            <h2 class="section-title">SKILLS</h2>
+            <div class="skills-container">
+                <div class="skills-list">
+                    <div class="skill-item"><span>Autocad Electrical</span></div>
+                    <div class="skill-item"><span>Problem Solving</span></div>
+                    <div class="skill-item"><span>Wordpress</span></div>
+                    <div class="skill-item"><span>UI Design</span></div>
+                    <div class="skill-item"><span>Time Management</span></div>
+                    <div class="skill-item"><span>Web Development</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projects Section -->
+        <div class="section">
+            <h2 class="section-title">PROJECTS</h2>
+            
+            <div class="project-item">
+                <div class="project-title">TESLA COIL</div>
+                <div class="project-description">
+                    My project aims to produce wireless power transmission to CFL lamp which saves energy for industrial field.
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">IOT PURPOSE FARMING MULTIPURPOSE ROVER</div>
+                <div class="project-description">
+                    IOT monitoring system collects and analyzes soil moisture, temperature, humidity, crop health, and other environmental factors for farming.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
